@@ -1,0 +1,40 @@
+// ============================================================================
+// MẪU QUYỀN NĂNG MỚI CỦA CHÚA — sao chép file này thành god/tools/TenQuyenNang.cpp (bỏ đuôi .sample).
+// Chỉ cần thêm file này: CMake tự quét god/tools/*.cpp, macro WB_REGISTER_TOOL tự đưa công cụ vào bảng.
+// Không cần sửa main.cpp, HudManager hay bất kỳ file nào khác.
+//
+// Checklist:
+//   1. Đặt id duy nhất, label tiếng Việt, group (trang nào trên bảng công cụ), order (vị trí trong trang).
+//   2. icon: {"tools", cột, hàng} / {"animals", ...} / {"human", ...}. Không có ảnh phù hợp: để trống -> hiện chữ trắng.
+//   3. Cọ tô liên tục:  usesBrush = continuous = true và dùng BrushPulse.
+//      Quyền năng một lần: kiểm tra `if (!c.click) return;`.
+//      Bấm ô là chạy luôn: instant = true.
+//      Nhiều lựa chọn: thêm info_.variants (mỗi biến thể một ô), đọc c.variant().
+//   4. Hiệu ứng thị giác: s.fx.push_back({Effect::BLESS/LIGHTNING/EXPLOSION/SPARK, x, y, 0, thờiGian, bánKính});
+//   5. Ghi sử: s.log(loại, "nội dung %d", ...);  Thông báo nhanh: c.services.say("...");
+// ============================================================================
+#include "god/ToolUtil.hpp"
+
+namespace wb {
+namespace {
+
+class ExampleTool : public IGodTool {
+public:
+    ExampleTool() {
+        info_ = {"example", "Ví dụ", "Mô tả ngắn hiện khi rê chuột", ToolGroup::Power, 99 /*, icon: {"tools", 0, 0}*/};
+        info_.usesBrush = true;
+    }
+    const ToolInfo& info() const override { return info_; }
+    void use(ToolContext& c) override {
+        if (!c.click) return;
+        c.sim.fx.push_back({Effect::BLESS, c.wx, c.wy, 0, 1.0f, (float)c.brush()});
+        c.sim.log(0, "Công cụ ví dụ được dùng tại (%d, %d)", (int)c.wx, (int)c.wy);
+    }
+private:
+    ToolInfo info_;
+};
+
+// WB_REGISTER_TOOL(ExampleTool)   // <- bỏ comment dòng này để kích hoạt
+
+}  // namespace
+}  // namespace wb
