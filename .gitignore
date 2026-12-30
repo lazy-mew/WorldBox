@@ -5,3 +5,17 @@ __pycache__/
 .env
 node_modules/
 .DS_Store
+note.md
+.vscode
+agent.md
+plan.md
+sfml_note.md
+png
+include
+join.md
+log.md
+config_docx.md
+build
+src_old
+update.md
+notework

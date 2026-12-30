@@ -34,6 +34,19 @@ private:
     ToolInfo info_;
 };
 
+class AgentTargetTool : public IGodTool {   // chọn đích cho nhiệm vụ, bấm trước khi đặt agent
+public:
+    AgentTargetTool() { info_ = {"agent_target", "Đặt đích nhiệm vụ", "Chọn nơi agent sẽ tới (thám hiểm, lập quốc)", ToolGroup::Creature, 90}; info_.showPreview = false; }
+    const ToolInfo& info() const override { return info_; }
+    void use(ToolContext& c) override {
+        if (!c.click || !c.sim.inMap(c.wx, c.wy)) return;
+        if (c.services.setMissionTarget) c.services.setMissionTarget(c.sim.tileOf(c.wx, c.wy));
+    }
+private:
+    ToolInfo info_;
+};
+WB_REGISTER_TOOL(AgentTargetTool)
+
 class ButcherTool : public IGodTool {
 public:
     ButcherTool() { info_ = {"butcher", "Giết thịt", "Giết con vật gần nhất; gia súc có chủ cho lương thực", ToolGroup::Event, 3}; info_.showPreview = false; }
@@ -93,7 +106,7 @@ private:
 class PlaceAgentTool : public IGodTool {
 public:
     PlaceAgentTool() {
-        info_ = {"place_agent", "Đặt Agent", "Bấm lên bản đồ để đặt điểm spawn cho Agent-RL (tên nhập ở bảng Agent)", ToolGroup::Creature, 1};
+        info_ = {"place_agent", "Đặt Agent", "Bấm lên bất kỳ đâu để đặt agent với nhiệm vụ đã chọn ở bảng Agent", ToolGroup::Creature, 1};
         static const char* names[RACE_COUNT] = {"Agent Người", "Agent Yêu tinh", "Agent Orc", "Agent Người lùn"};
         for (int r = 0; r < RACE_COUNT; r++) info_.variants.push_back({names[r], {}});
         info_.showPreview = true;

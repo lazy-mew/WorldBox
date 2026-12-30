@@ -45,7 +45,10 @@ struct ToolState {
     int variant = 0;                // biến thể đang chọn (loài, tộc, địa hình...)
     int race = 0;                   // tộc đang chọn ở trang "Sinh vật" (dùng cho Agent ngẫu nhiên)
     int brush = 3;                  // bán kính cọ
-    char agentName[64] = "Agent";   // tên đặt cho Agent-RL
+    char agentName[64] = "Agent";   // tên đặt cho agent
+    int mission = 0;                // MissionType; -1 = để AI tự học (RL)
+    int missionCiv = 0;             // vương quốc mục tiêu (nếu nhiệm vụ cần)
+    int missionTarget = -1;         // ô đích đã chọn trên bản đồ (-1 = tự chọn)
 };
 
 // Dịch vụ do chương trình chính cung cấp cho công cụ (để công cụ không phụ thuộc UI / agent).
@@ -54,6 +57,7 @@ struct GodServices {
     std::function<bool(int race, float x, float y, const std::string& name, std::string& error)> spawnAgent;
     std::function<bool(int race, std::string& error)> spawnRandomAgent;
     std::function<void(const std::string&)> toast;
+    std::function<void(int tile)> setMissionTarget;
     std::function<void(Overlay)> toggleOverlay;
     void say(const std::string& t) const { if (toast) toast(t); }
 };

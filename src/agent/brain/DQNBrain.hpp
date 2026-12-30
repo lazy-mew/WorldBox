@@ -4,6 +4,7 @@
 #include "agent/core/AgentConfig.hpp"
 #include "agent/learning/ReplayBuffer.hpp"
 
+#include <deque>
 #include <random>
 #include <vector>
 
@@ -30,26 +31,50 @@ private:
         std::array<float, LearnedActionCount> output{};
     };
 
+    struct NoisyNetwork {
+        std::vector<float> inputWeights;
+        std::vector<float> inputBias;
+        std::vector<float> outputWeights;
+        std::vector<float> outputBias;
+        std::vector<float> inputWeightNoise;
+        std::vector<float> inputBiasNoise;
+        std::vector<float> outputWeightNoise;
+        std::vector<float> outputBiasNoise;
+    };
+
     ForwardResult forward(const std::vector<float>& inputWeights,
                           const std::vector<float>& inputBias,
                           const std::vector<float>& outputWeights,
                           const std::vector<float>& outputBias,
                           const Observation& observation) const;
+    NoisyNetwork sampleNoisyNetwork(bool target);
     void copyTargetNetwork();
+    void recordNStep(const Transition& transition);
+    void replayNStepSequence();
 
     AgentConfig config_;
     ReplayBuffer replay_;
     std::mt19937 random_;
-    float epsilon_;
+    float epsilon_ = 0.0F;
     std::size_t trainingSteps_ = 0;
+    static constexpr std::size_t NStepSize = 3;
+    std::deque<Transition> pendingTransitions_;
     std::vector<float> onlineInputWeights_;
     std::vector<float> onlineInputBias_;
     std::vector<float> onlineOutputWeights_;
     std::vector<float> onlineOutputBias_;
+    std::vector<float> onlineInputWeightSigma_;
+    std::vector<float> onlineInputBiasSigma_;
+    std::vector<float> onlineOutputWeightSigma_;
+    std::vector<float> onlineOutputBiasSigma_;
     std::vector<float> targetInputWeights_;
     std::vector<float> targetInputBias_;
     std::vector<float> targetOutputWeights_;
     std::vector<float> targetOutputBias_;
+    std::vector<float> targetInputWeightSigma_;
+    std::vector<float> targetInputBiasSigma_;
+    std::vector<float> targetOutputWeightSigma_;
+    std::vector<float> targetOutputBiasSigma_;
 };
 
 } // namespace worldbox::agent

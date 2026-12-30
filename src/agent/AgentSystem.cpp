@@ -165,7 +165,10 @@ void AgentSystem::updateAgent(Agent& agent, const WorldState& world) {
     const auto progress = TaskManager::evaluate(*agent.task, world, *current, agent.elapsedTicks);
     const auto objective = TaskManager::objective(*agent.task, world, *current, progress);
     const auto observation = ObservationBuilder::build(
-        *current, ownCiv, targetCiv, objective, agent.deaths);
+        *current, ownCiv, targetCiv, objective, agent.deaths,
+        agent.taskSpec.targetCivilizationId != 0 && current->civilizationId != 0
+            ? world.relation(current->civilizationId, agent.taskSpec.targetCivilizationId)
+            : RelationSnapshot{});
     const auto validActions = ActionSpace::validActions(*current, objective);
     recordStep(agent, observation, validActions, progress, false);
 
@@ -220,6 +223,13 @@ void AgentSystem::saveAll() const {
     for (const auto& agent : agents_.values()) {
         experienceStore_.save(agent.id, *agent.brain);
     }
+}
+
+bool AgentSystem::forgetAgent(AgentId id) {
+    const auto* agent = agents_.find(id);
+    if (agent == nullptr) return false;
+    experienceStore_.save(id, *agent->brain);
+    return agents_.erase(id);
 }
 
 std::optional<AgentStatus> AgentSystem::status(AgentId id) const {

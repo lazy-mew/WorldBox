@@ -47,7 +47,16 @@ public:
         if (!input || std::string(magic, sizeof(magic)) != "WBAGENT1") {
             throw std::runtime_error("invalid agent experience file: " + path.string());
         }
-        brain.load(input);
+        try {
+            brain.load(input);
+        } catch (const IncompatibleExperienceError&) {
+            // Kinh nghiệm cũ học với cấu trúc quan sát khác: giữ lại bản sao và cho agent học lại từ đầu.
+            input.close();
+            auto backup = path;
+            backup += ".incompatible";
+            std::filesystem::rename(path, backup, error);
+            return false;
+        }
         return true;
     }
 

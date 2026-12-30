@@ -27,6 +27,7 @@ public:
         action.targetY = agent.respawnY;
         action.race = agent.race;
         action.stats = agent.stats;
+        action.name = agent.taskSpec.title;
         return action;
     }
 };

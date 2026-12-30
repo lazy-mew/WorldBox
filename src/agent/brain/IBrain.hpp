@@ -1,12 +1,20 @@
 //Lớp ảo chung cho cả baseline và Não RL 
 #pragma once
 
+#include <stdexcept>
+
 #include "agent/action/ActionSpace.hpp"
 #include "agent/learning/ReplayBuffer.hpp"
 
 #include <iosfwd>
 
 namespace worldbox::agent {
+
+// File kinh nghiệm cũ không khớp cấu trúc mạng hiện tại (đổi kích thước quan sát / lớp ẩn...).
+class IncompatibleExperienceError : public std::runtime_error {
+public:
+    using std::runtime_error::runtime_error;
+};
 
 class IBrain {
 public:

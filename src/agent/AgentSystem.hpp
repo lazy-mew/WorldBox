@@ -39,6 +39,7 @@ public:
     AgentId spawnAgent(const SpawnRequest& request);
     void update(const WorldState& world);
     void saveAll() const;
+    bool forgetAgent(AgentId id);
     std::optional<AgentStatus> status(AgentId id) const;
     std::vector<AgentStatus> statuses() const;
 

@@ -44,7 +44,7 @@ struct AgentConfig {
     float rewardDeathPenalty = -2.0F;
     std::size_t replayCapacity = 20000;
     std::size_t batchSize = 64;
-    std::size_t hiddenSize = 48;
+    std::size_t hiddenSize = 96;
     std::size_t trainEverySteps = 4;
     std::size_t targetUpdateInterval = 250;
     std::size_t respawnDelayTicks = 30;

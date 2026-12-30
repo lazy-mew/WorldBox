@@ -1,0 +1,1195 @@
+{
+  "capBase": 2,
+  "capBuildings": [
+    "school",
+    "research",
+    "academy"
+  ],
+  "crashDecay": 0.0020000000949949026,
+  "decayRate": 0.03999999910593033,
+  "domains": [
+    {
+      "color": [
+        150,
+        105,
+        55
+      ],
+      "key": "wood",
+      "name": "Gỗ & Mộc",
+      "practiceBuildings": [],
+      "raceAffinity": [
+        1.0,
+        1.399999976158142,
+        1.0,
+        0.8999999761581421
+      ],
+      "xpToNext": [
+        30.0,
+        90.0,
+        220.0,
+        480.0,
+        900.0
+      ]
+    },
+    {
+      "color": [
+        150,
+        150,
+        160
+      ],
+      "key": "stone",
+      "name": "Đá & Khai khoáng",
+      "practiceBuildings": [],
+      "raceAffinity": [
+        1.0,
+        0.800000011920929,
+        1.0,
+        1.399999976158142
+      ],
+      "xpToNext": [
+        30.0,
+        90.0,
+        220.0,
+        480.0,
+        900.0
+      ]
+    },
+    {
+      "color": [
+        220,
+        120,
+        60
+      ],
+      "key": "metal",
+      "name": "Luyện kim",
+      "practiceBuildings": [
+        "workshop",
+        "foundry"
+      ],
+      "raceAffinity": [
+        1.0,
+        0.800000011920929,
+        1.100000023841858,
+        1.399999976158142
+      ],
+      "xpToNext": [
+        40.0,
+        120.0,
+        300.0,
+        650.0,
+        1200.0
+      ]
+    },
+    {
+      "color": [
+        120,
+        190,
+        80
+      ],
+      "key": "farming",
+      "name": "Nông nghiệp",
+      "practiceBuildings": [
+        "farm"
+      ],
+      "raceAffinity": [
+        1.100000023841858,
+        1.100000023841858,
+        0.800000011920929,
+        1.0
+      ],
+      "xpToNext": [
+        30.0,
+        90.0,
+        220.0,
+        480.0,
+        900.0
+      ]
+    },
+    {
+      "color": [
+        70,
+        150,
+        220
+      ],
+      "key": "maritime",
+      "name": "Hàng hải",
+      "practiceBuildings": [
+        "harbor",
+        "shipyard",
+        "naval_academy"
+      ],
+      "raceAffinity": [
+        1.0,
+        1.0,
+        0.8999999761581421,
+        0.800000011920929
+      ],
+      "xpToNext": [
+        40.0,
+        120.0,
+        300.0,
+        650.0,
+        1200.0
+      ]
+    },
+    {
+      "color": [
+        210,
+        70,
+        70
+      ],
+      "key": "military",
+      "name": "Quân sự",
+      "practiceBuildings": [
+        "garrison",
+        "barracks",
+        "archery_range",
+        "stable",
+        "naval_academy"
+      ],
+      "raceAffinity": [
+        1.0,
+        0.8999999761581421,
+        1.399999976158142,
+        1.100000023841858
+      ],
+      "xpToNext": [
+        40.0,
+        120.0,
+        300.0,
+        650.0,
+        1200.0
+      ]
+    },
+    {
+      "color": [
+        230,
+        195,
+        70
+      ],
+      "key": "trade",
+      "name": "Thương mại",
+      "practiceBuildings": [
+        "market"
+      ],
+      "raceAffinity": [
+        1.100000023841858,
+        1.0,
+        0.800000011920929,
+        1.100000023841858
+      ],
+      "xpToNext": [
+        40.0,
+        120.0,
+        300.0,
+        650.0,
+        1200.0
+      ]
+    },
+    {
+      "color": [
+        170,
+        120,
+        230
+      ],
+      "key": "scholar",
+      "name": "Học thuật",
+      "practiceBuildings": [
+        "school",
+        "research"
+      ],
+      "raceAffinity": [
+        1.100000023841858,
+        1.100000023841858,
+        0.699999988079071,
+        1.0
+      ],
+      "xpToNext": [
+        50.0,
+        150.0,
+        380.0,
+        800.0,
+        1500.0
+      ]
+    }
+  ],
+  "practiceFreeLevel": 2,
+  "rates": {
+    "farm_build": 0.05000000074505806,
+    "farm_food": 0.30000001192092896,
+    "farm_pop": 0.0020000000949949026,
+    "metal_build": 0.05999999865889549,
+    "metal_craft": 0.5,
+    "metal_stock": 0.550000011920929,
+    "mil_build": 0.05000000074505806,
+    "mil_casualty": 0.4000000059604645,
+    "mil_soldiers": 0.012000000104308128,
+    "mil_war": 0.25,
+    "scholar_pop": 0.0020000000949949026,
+    "scholar_research": 0.30000001192092896,
+    "scholar_scholars": 0.03999999910593033,
+    "sea_caravan": 0.30000001192092896,
+    "sea_fleet": 0.07999999821186066,
+    "sea_harbor": 0.10000000149011612,
+    "sea_training": 0.11999999731779099,
+    "stone_build": 0.019999999552965164,
+    "stone_pop": 0.001500000013038516,
+    "stone_stock": 0.4000000059604645,
+    "trade_caravan": 0.25,
+    "trade_market": 0.05000000074505806,
+    "trade_rate": 0.11999999731779099,
+    "wood_build": 0.03500000014901161,
+    "wood_pop": 0.0024999999441206455,
+    "wood_stock": 0.44999998807907104
+  },
+  "shareInterval": 10.0,
+  "shareStrength": 0.25,
+  "unlocks": [
+    {
+      "after": [],
+      "desc": "Nhận biết gỗ và dựng lều thô sơ",
+      "id": "chop_wood",
+      "kind": "ability",
+      "minIntel": 0.0,
+      "minPop": 0,
+      "modifiers": {},
+      "name": "Chặt cây lấy gỗ",
+      "requires": [
+        {
+          "domain": "wood",
+          "level": 0
+        }
+      ],
+      "target": "chop_wood"
+    },
+    {
+      "after": [],
+      "desc": "Đào đá, dựng tường rào",
+      "id": "mine_stone",
+      "kind": "ability",
+      "minIntel": 0.0,
+      "minPop": 0,
+      "modifiers": {},
+      "name": "Khai thác đá & đất",
+      "requires": [
+        {
+          "domain": "stone",
+          "level": 0
+        }
+      ],
+      "target": "mine_stone"
+    },
+    {
+      "after": [],
+      "desc": "Ổn định lương thực ban đầu",
+      "id": "forage",
+      "kind": "ability",
+      "minIntel": 0.0,
+      "minPop": 0,
+      "modifiers": {},
+      "name": "Săn bắt hái lượm",
+      "requires": [
+        {
+          "domain": "farming",
+          "level": 0
+        }
+      ],
+      "target": "forage"
+    },
+    {
+      "after": [
+        "chop_wood"
+      ],
+      "desc": "Tăng giới hạn dân cư và sinh sản",
+      "id": "house",
+      "kind": "building",
+      "minIntel": 0.0,
+      "minPop": 0,
+      "modifiers": {},
+      "name": "Kiến trúc nhà gỗ",
+      "requires": [
+        {
+          "domain": "wood",
+          "level": 1
+        }
+      ],
+      "target": "house"
+    },
+    {
+      "after": [
+        "house"
+      ],
+      "desc": "Nhà kho nhận tài nguyên",
+      "id": "storage",
+      "kind": "building",
+      "minIntel": 0.0,
+      "minPop": 0,
+      "modifiers": {},
+      "name": "Kho chứa",
+      "requires": [
+        {
+          "domain": "wood",
+          "level": 2
+        }
+      ],
+      "target": "storage"
+    },
+    {
+      "after": [
+        "mine_stone"
+      ],
+      "desc": "Chế tạo công cụ và vũ khí thô",
+      "id": "workshop",
+      "kind": "building",
+      "minIntel": 0.0,
+      "minPop": 0,
+      "modifiers": {},
+      "name": "Xưởng thủ công",
+      "requires": [
+        {
+          "domain": "metal",
+          "level": 1
+        },
+        {
+          "domain": "wood",
+          "level": 2
+        }
+      ],
+      "target": "workshop"
+    },
+    {
+      "after": [
+        "forage"
+      ],
+      "desc": "Định cư lâu dài, tạo kho thóc",
+      "id": "farm",
+      "kind": "building",
+      "minIntel": 0.0,
+      "minPop": 0,
+      "modifiers": {},
+      "name": "Nông nghiệp & Ruộng",
+      "requires": [
+        {
+          "domain": "farming",
+          "level": 1
+        }
+      ],
+      "target": "farm"
+    },
+    {
+      "after": [
+        "farm"
+      ],
+      "desc": "Tăng sản lượng lương thực",
+      "id": "terrace",
+      "kind": "building",
+      "minIntel": 0.0,
+      "minPop": 0,
+      "modifiers": {
+        "food_yield": 0.20000000298023224
+      },
+      "name": "Ruộng bậc thang",
+      "requires": [
+        {
+          "domain": "farming",
+          "level": 3
+        },
+        {
+          "domain": "stone",
+          "level": 2
+        }
+      ],
+      "target": "terrace"
+    },
+    {
+      "after": [],
+      "desc": "Ổn định và hồi máu quanh đền",
+      "id": "temple",
+      "kind": "building",
+      "minIntel": 0.0,
+      "minPop": 20,
+      "modifiers": {},
+      "name": "Đền thờ",
+      "requires": [
+        {
+          "domain": "scholar",
+          "level": 1
+        }
+      ],
+      "target": "temple"
+    },
+    {
+      "after": [],
+      "desc": "Nghi lễ cộng đồng",
+      "id": "ritualtent",
+      "kind": "building",
+      "minIntel": 0.0,
+      "minPop": 0,
+      "modifiers": {},
+      "name": "Lều nghi lễ",
+      "requires": [
+        {
+          "domain": "scholar",
+          "level": 1
+        }
+      ],
+      "target": "ritualtent"
+    },
+    {
+      "after": [
+        "storage"
+      ],
+      "desc": "Mở giao thương trong nước",
+      "id": "market",
+      "kind": "building",
+      "minIntel": 0.0,
+      "minPop": 0,
+      "modifiers": {},
+      "name": "Chợ",
+      "requires": [
+        {
+          "domain": "trade",
+          "level": 1
+        },
+        {
+          "domain": "wood",
+          "level": 2
+        }
+      ],
+      "target": "market"
+    },
+    {
+      "after": [
+        "market"
+      ],
+      "desc": "Tăng ổn định và hấp dẫn dân cư",
+      "id": "plaza",
+      "kind": "building",
+      "minIntel": 0.0,
+      "minPop": 0,
+      "modifiers": {},
+      "name": "Quảng trường",
+      "requires": [
+        {
+          "domain": "trade",
+          "level": 2
+        },
+        {
+          "domain": "stone",
+          "level": 2
+        }
+      ],
+      "target": "plaza"
+    },
+    {
+      "after": [],
+      "desc": "Huấn luyện lính bộ cơ bản",
+      "id": "garrison",
+      "kind": "building",
+      "minIntel": 0.0,
+      "minPop": 15,
+      "modifiers": {},
+      "name": "Doanh trại nhỏ",
+      "requires": [
+        {
+          "domain": "military",
+          "level": 0
+        }
+      ],
+      "target": "garrison"
+    },
+    {
+      "after": [
+        "mine_stone"
+      ],
+      "desc": "Phòng thủ tầm xa",
+      "id": "watchtower",
+      "kind": "building",
+      "minIntel": 0.0,
+      "minPop": 0,
+      "modifiers": {},
+      "name": "Tháp canh",
+      "requires": [
+        {
+          "domain": "military",
+          "level": 1
+        },
+        {
+          "domain": "stone",
+          "level": 2
+        }
+      ],
+      "target": "watchtower"
+    },
+    {
+      "after": [
+        "house"
+      ],
+      "desc": "Tăng tốc nghiên cứu và nâng trần tri thức",
+      "id": "school",
+      "kind": "building",
+      "minIntel": 0.30000001192092896,
+      "minPop": 25,
+      "modifiers": {},
+      "name": "Học viện & Chữ viết",
+      "requires": [
+        {
+          "domain": "scholar",
+          "level": 2
+        }
+      ],
+      "target": "school"
+    },
+    {
+      "after": [],
+      "desc": "Nghiên cứu chuyên sâu",
+      "id": "research",
+      "kind": "building",
+      "minIntel": 0.4000000059604645,
+      "minPop": 15,
+      "modifiers": {},
+      "name": "Viện nghiên cứu",
+      "requires": [
+        {
+          "domain": "scholar",
+          "level": 2
+        },
+        {
+          "domain": "stone",
+          "level": 1
+        }
+      ],
+      "target": "research"
+    },
+    {
+      "after": [
+        "storage"
+      ],
+      "desc": "Hỗ trợ thuyền ven biển",
+      "id": "harbor",
+      "kind": "building",
+      "minIntel": 0.0,
+      "minPop": 0,
+      "modifiers": {},
+      "name": "Bến cảng",
+      "requires": [
+        {
+          "domain": "maritime",
+          "level": 0
+        },
+        {
+          "domain": "wood",
+          "level": 2
+        }
+      ],
+      "target": "harbor"
+    },
+    {
+      "after": [
+        "workshop"
+      ],
+      "desc": "Rèn công cụ sắt và vũ khí thô",
+      "id": "iron_tools",
+      "kind": "ability",
+      "minIntel": 0.0,
+      "minPop": 0,
+      "modifiers": {},
+      "name": "Luyện kim cơ bản",
+      "requires": [
+        {
+          "domain": "metal",
+          "level": 2
+        }
+      ],
+      "target": "smith_iron"
+    },
+    {
+      "after": [
+        "harbor"
+      ],
+      "desc": "Thương thuyền vượt biển, tận dụng hải lưu",
+      "id": "ship_trade",
+      "kind": "ability",
+      "minIntel": 0.4000000059604645,
+      "minPop": 30,
+      "modifiers": {
+        "ship_speed": 0.25
+      },
+      "name": "Đóng thuyền buôn",
+      "requires": [
+        {
+          "domain": "maritime",
+          "level": 3
+        },
+        {
+          "domain": "wood",
+          "level": 4
+        }
+      ],
+      "target": "ship_trade"
+    },
+    {
+      "after": [
+        "garrison"
+      ],
+      "desc": "Huấn luyện quân quy mô lớn",
+      "id": "barracks",
+      "kind": "building",
+      "minIntel": 0.0,
+      "minPop": 30,
+      "modifiers": {},
+      "name": "Trại lính",
+      "requires": [
+        {
+          "domain": "military",
+          "level": 2
+        },
+        {
+          "domain": "metal",
+          "level": 1
+        }
+      ],
+      "target": "barracks"
+    },
+    {
+      "after": [
+        "barracks"
+      ],
+      "desc": "Thành trì kiên cố, mở doanh trại",
+      "id": "castle",
+      "kind": "building",
+      "minIntel": 0.0,
+      "minPop": 40,
+      "modifiers": {},
+      "name": "Lâu đài & Thành luỹ",
+      "requires": [
+        {
+          "domain": "military",
+          "level": 3
+        },
+        {
+          "domain": "stone",
+          "level": 3
+        },
+        {
+          "domain": "wood",
+          "level": 3
+        }
+      ],
+      "target": "castle"
+    },
+    {
+      "after": [
+        "garrison"
+      ],
+      "desc": "Huấn luyện cung thủ",
+      "id": "archery_range",
+      "kind": "building",
+      "minIntel": 0.0,
+      "minPop": 22,
+      "modifiers": {},
+      "name": "Trường bắn cung",
+      "requires": [
+        {
+          "domain": "military",
+          "level": 1
+        }
+      ],
+      "target": "archery_range"
+    },
+    {
+      "after": [
+        "barracks"
+      ],
+      "desc": "Huấn luyện kỵ binh",
+      "id": "stable",
+      "kind": "building",
+      "minIntel": 0.0,
+      "minPop": 28,
+      "modifiers": {},
+      "name": "Chuồng ngựa",
+      "requires": [
+        {
+          "domain": "military",
+          "level": 2
+        },
+        {
+          "domain": "wood",
+          "level": 2
+        }
+      ],
+      "target": "stable"
+    },
+    {
+      "after": [
+        "harbor"
+      ],
+      "desc": "Nghiên cứu và huấn luyện thủy thủ",
+      "id": "naval_academy",
+      "kind": "building",
+      "minIntel": 0.0,
+      "minPop": 30,
+      "modifiers": {},
+      "name": "Học viện hải quân",
+      "requires": [
+        {
+          "domain": "maritime",
+          "level": 2
+        },
+        {
+          "domain": "military",
+          "level": 1
+        }
+      ],
+      "target": "naval_academy"
+    },
+    {
+      "after": [
+        "harbor"
+      ],
+      "desc": "Đóng thuyền buôn và chiến thuyền",
+      "id": "shipyard",
+      "kind": "building",
+      "minIntel": 0.0,
+      "minPop": 25,
+      "modifiers": {},
+      "name": "Xưởng đóng tàu",
+      "requires": [
+        {
+          "domain": "maritime",
+          "level": 2
+        },
+        {
+          "domain": "wood",
+          "level": 3
+        }
+      ],
+      "target": "shipyard"
+    },
+    {
+      "after": [
+        "iron_tools"
+      ],
+      "desc": "Chế tạo giáp sắt, vũ khí tối tân",
+      "id": "foundry",
+      "kind": "building",
+      "minIntel": 0.0,
+      "minPop": 40,
+      "modifiers": {},
+      "name": "Lò rèn đại công xưởng",
+      "requires": [
+        {
+          "domain": "metal",
+          "level": 3
+        },
+        {
+          "domain": "stone",
+          "level": 2
+        }
+      ],
+      "target": "foundry"
+    },
+    {
+      "after": [
+        "iron_tools"
+      ],
+      "desc": "Giáp và vũ khí sắt cho quân đội",
+      "id": "equip_iron",
+      "kind": "equipment",
+      "minIntel": 0.0,
+      "minPop": 0,
+      "modifiers": {},
+      "name": "Trang bị sắt",
+      "requires": [
+        {
+          "domain": "metal",
+          "level": 3
+        }
+      ],
+      "target": "equip_iron"
+    },
+    {
+      "after": [
+        "market"
+      ],
+      "desc": "Tuyến giao thương, tích luỹ vàng",
+      "id": "grandmarket",
+      "kind": "building",
+      "minIntel": 0.0,
+      "minPop": 40,
+      "modifiers": {
+        "trade_yield": 0.20000000298023224
+      },
+      "name": "Thương nghiệp & Chợ lớn",
+      "requires": [
+        {
+          "domain": "trade",
+          "level": 4
+        }
+      ],
+      "target": "grandmarket"
+    },
+    {
+      "after": [
+        "research"
+      ],
+      "desc": "Nghiên cứu tối thượng",
+      "id": "academy",
+      "kind": "building",
+      "minIntel": 0.5,
+      "minPop": 40,
+      "modifiers": {},
+      "name": "Viện hàn lâm",
+      "requires": [
+        {
+          "domain": "scholar",
+          "level": 4
+        }
+      ],
+      "target": "academy"
+    },
+    {
+      "after": [
+        "school"
+      ],
+      "desc": "Chính thể cộng hoà",
+      "id": "parliament",
+      "kind": "building",
+      "minIntel": 0.5,
+      "minPop": 60,
+      "modifiers": {},
+      "name": "Tòa Quốc hội",
+      "requires": [
+        {
+          "domain": "scholar",
+          "level": 4
+        },
+        {
+          "domain": "trade",
+          "level": 3
+        }
+      ],
+      "target": "parliament"
+    },
+    {
+      "after": [
+        "temple"
+      ],
+      "desc": "Biểu tượng văn minh",
+      "id": "monolith",
+      "kind": "building",
+      "minIntel": 0.0,
+      "minPop": 40,
+      "modifiers": {},
+      "name": "Đài tưởng niệm",
+      "requires": [
+        {
+          "domain": "scholar",
+          "level": 2
+        },
+        {
+          "domain": "stone",
+          "level": 2
+        }
+      ],
+      "target": "monolith"
+    },
+    {
+      "after": [
+        "ship_trade"
+      ],
+      "desc": "Thuyền ra khơi xa, đi xuôi hải lưu nhanh hơn",
+      "id": "deep_sea",
+      "kind": "ability",
+      "minIntel": 0.0,
+      "minPop": 0,
+      "modifiers": {
+        "current_gain": 0.25
+      },
+      "name": "Viễn dương",
+      "requires": [
+        {
+          "domain": "maritime",
+          "level": 4
+        },
+        {
+          "domain": "trade",
+          "level": 3
+        }
+      ],
+      "target": "deep_sea"
+    },
+    {
+      "after": [
+        "equip_iron"
+      ],
+      "desc": "Vũ khí vàng, giáp cao cấp",
+      "id": "equip_gold",
+      "kind": "equipment",
+      "minIntel": 0.0,
+      "minPop": 0,
+      "modifiers": {},
+      "name": "Trang bị vàng",
+      "requires": [
+        {
+          "domain": "metal",
+          "level": 4
+        }
+      ],
+      "target": "equip_gold"
+    },
+    {
+      "after": [
+        "academy"
+      ],
+      "desc": "Định vị sao, nâng cấp tối đa viện nghiên cứu",
+      "id": "astronomy",
+      "kind": "milestone",
+      "minIntel": 0.6000000238418579,
+      "minPop": 60,
+      "modifiers": {
+        "research_speed": 0.25
+      },
+      "name": "Khoa học & Thiên văn",
+      "requires": [
+        {
+          "domain": "scholar",
+          "level": 5
+        },
+        {
+          "domain": "maritime",
+          "level": 3
+        }
+      ],
+      "target": "astronomy"
+    },
+    {
+      "after": [
+        "equip_gold"
+      ],
+      "desc": "Trang bị tối thượng cho quân đội",
+      "id": "equip_titan",
+      "kind": "equipment",
+      "minIntel": 0.6000000238418579,
+      "minPop": 80,
+      "modifiers": {},
+      "name": "Giáp Titanium",
+      "requires": [
+        {
+          "domain": "metal",
+          "level": 5
+        },
+        {
+          "domain": "scholar",
+          "level": 4
+        }
+      ],
+      "target": "equip_titan"
+    },
+    {
+      "after": [
+        "deep_sea"
+      ],
+      "desc": "Thuyền cưỡi hải lưu: xuôi dòng cực nhanh",
+      "id": "ocean_master",
+      "kind": "milestone",
+      "minIntel": 0.0,
+      "minPop": 0,
+      "modifiers": {
+        "current_gain": 0.5
+      },
+      "name": "Làm chủ đại dương",
+      "requires": [
+        {
+          "domain": "maritime",
+          "level": 5
+        },
+        {
+          "domain": "wood",
+          "level": 4
+        }
+      ],
+      "target": "ocean_master"
+    },
+    {
+      "after": [
+        "terrace"
+      ],
+      "desc": "Luân canh và chọn giống giúp ruộng bền vững hơn",
+      "id": "crop_rotation",
+      "kind": "milestone",
+      "minIntel": 0.0,
+      "minPop": 25,
+      "modifiers": {
+        "food_yield": 0.15000000596046448
+      },
+      "name": "Luân canh mùa vụ",
+      "requires": [
+        {
+          "domain": "farming",
+          "level": 3
+        },
+        {
+          "domain": "scholar",
+          "level": 1
+        }
+      ],
+      "target": "crop_rotation"
+    },
+    {
+      "after": [
+        "workshop"
+      ],
+      "desc": "Dụng cụ và quản lý rừng tăng hiệu quả khai thác gỗ",
+      "id": "selective_logging",
+      "kind": "milestone",
+      "minIntel": 0.0,
+      "minPop": 20,
+      "modifiers": {
+        "wood_gather_speed": 0.20000000298023224
+      },
+      "name": "Lâm nghiệp chọn lọc",
+      "requires": [
+        {
+          "domain": "wood",
+          "level": 3
+        },
+        {
+          "domain": "trade",
+          "level": 1
+        }
+      ],
+      "target": "selective_logging"
+    },
+    {
+      "after": [
+        "iron_tools"
+      ],
+      "desc": "Kỹ thuật chống lò giúp khai thác quặng hiệu quả hơn",
+      "id": "deep_mining",
+      "kind": "milestone",
+      "minIntel": 0.25,
+      "minPop": 30,
+      "modifiers": {
+        "mining_speed": 0.20000000298023224
+      },
+      "name": "Khai mỏ chiều sâu",
+      "requires": [
+        {
+          "domain": "stone",
+          "level": 3
+        },
+        {
+          "domain": "metal",
+          "level": 2
+        }
+      ],
+      "target": "deep_mining"
+    },
+    {
+      "after": [
+        "school"
+      ],
+      "desc": "Giảm tử vong tuổi già và cải thiện sức khỏe dân cư",
+      "id": "public_health",
+      "kind": "milestone",
+      "minIntel": 0.30000001192092896,
+      "minPop": 35,
+      "modifiers": {
+        "birth_rate": 0.11999999731779099,
+        "old_age_resistance": 0.11999999731779099
+      },
+      "name": "Vệ sinh cộng đồng",
+      "requires": [
+        {
+          "domain": "farming",
+          "level": 2
+        },
+        {
+          "domain": "scholar",
+          "level": 2
+        }
+      ],
+      "target": "public_health"
+    },
+    {
+      "after": [
+        "barracks"
+      ],
+      "desc": "Kho vận và kỷ luật giúp duy trì quân đội hiệu quả",
+      "id": "military_logistics",
+      "kind": "milestone",
+      "minIntel": 0.3499999940395355,
+      "minPop": 40,
+      "modifiers": {
+        "recruit_speed": 0.20000000298023224,
+        "soldier_upkeep": 0.15000000596046448
+      },
+      "name": "Hậu cần quân đội",
+      "requires": [
+        {
+          "domain": "military",
+          "level": 3
+        },
+        {
+          "domain": "trade",
+          "level": 2
+        }
+      ],
+      "target": "military_logistics"
+    },
+    {
+      "after": [
+        "castle"
+      ],
+      "desc": "Tổ chức tuyến đồn trú quanh các làng biên giới",
+      "id": "fortress_planning",
+      "kind": "milestone",
+      "minIntel": 0.550000011920929,
+      "minPop": 50,
+      "modifiers": {
+        "defense_priority": 0.30000001192092896,
+        "defense_strength": 0.20000000298023224
+      },
+      "name": "Quy hoạch phòng thủ",
+      "requires": [
+        {
+          "domain": "military",
+          "level": 4
+        },
+        {
+          "domain": "stone",
+          "level": 3
+        }
+      ],
+      "target": "fortress_planning"
+    },
+    {
+      "after": [
+        "school",
+        "market"
+      ],
+      "desc": "Quy hoạch khu dân cư và tái sử dụng công trình cũ",
+      "id": "civic_planning",
+      "kind": "milestone",
+      "minIntel": 0.550000011920929,
+      "minPop": 45,
+      "modifiers": {
+        "build_speed": 0.15000000596046448,
+        "urban_reform": 0.25
+      },
+      "name": "Quy hoạch đô thị",
+      "requires": [
+        {
+          "domain": "scholar",
+          "level": 3
+        },
+        {
+          "domain": "trade",
+          "level": 2
+        }
+      ],
+      "target": "civic_planning"
+    }
+  ]
+}

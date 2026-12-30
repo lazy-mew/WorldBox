@@ -29,6 +29,9 @@ public:
 
     static ActionMask validActions(const AgentSnapshot& agent,
                                    const TaskObjective& objective) noexcept {
+        if (agent.busy) {
+            return {true, false, false, false, false, false, false, false};
+        }
         return {true, objective.hasPosition,
                 agent.canGather && agent.nearestResourceX && agent.nearestResourceY,
                 agent.canBuild && agent.buildSiteNearby,

@@ -5,6 +5,7 @@
 
 #include <cstddef>
 #include <cstdint>
+#include <string>
 
 namespace worldbox::agent {
 
@@ -32,6 +33,7 @@ struct Action {
     float amount = 0.0F;
     Race race = Race::Human;
     AgentStats stats{};
+    std::string name;
 };
 
 } // namespace worldbox::agent

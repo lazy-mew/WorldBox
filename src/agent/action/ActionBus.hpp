@@ -28,6 +28,12 @@ public:
         return result;
     }
 
+    void clear() {
+        std::lock_guard<std::mutex> lock(mutex_);
+        std::queue<Action> empty;
+        actions_.swap(empty);
+    }
+
 private:
     std::mutex mutex_;
     std::queue<Action> actions_;
